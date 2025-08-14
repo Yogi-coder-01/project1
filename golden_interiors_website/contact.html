@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — GT Interiors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <div class="container nav-wrap">
+    <div class="logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 21V8l9-5 9 5v13" stroke="#d4af37" stroke-width="1.5"/><path d="M9 21V12h6v9" stroke="#d4af37" stroke-width="1.5"/></svg>
+      <div>GT <span>Interiors</span></div>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="nav-cta" href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+  <section class="section">
+    <div class="container split">
+      <div class="card" style="padding:24px">
+        <h2>Get in touch</h2>
+        <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.');">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <input type="text" placeholder="Phone">
+          <textarea rows="5" placeholder="Tell us about your project"></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+      <div class="card map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.047713781123!2d80.2707!3d13.0827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265d8a65a2ab3%3A0x6f2c1d76d4b31a!2sCoimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+<footer>
+  <div class="container">
+    © 2025 GT Interiors — Coimbatore · Home · Kitchen · Office Cupboards
+  </div>
+</footer>
+
+</body>
+</html>
